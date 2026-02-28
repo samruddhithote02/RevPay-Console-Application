@@ -1,0 +1,9 @@
+target/
+*.class
+bin/
+logs/
+.settings/
+.project
+.classpath
+.apt_generated/
+.apt_generated_tests/
